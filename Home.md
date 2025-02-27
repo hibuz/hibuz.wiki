@@ -61,6 +61,10 @@ GPU 기반 All-to-All 커널을 제공하여 MoE 디스패치 및 결합 연산�
 지식증류는 굉장히 널리 쓰이는기법(특히 연구)으로, 작년에는 구글에서 오픈AI 데이터를 그렇게 가져가서 학습했다는 내부고발이 나왔으나 공식적으로 부인
 후발주자들이 이걸 증류 기법으로 시간과 비용을 줄이고 있는건 공공연한 사실
 
+복잡한 추론 문제를 해결하기 위해 LLM이 작업 내재적 추론 구조를 스스로 발견하는 Self-Discover를 소개한다.
+
+[Chain of Thought](https://www.ncloud-forums.com/topic/63/) (CoT), [CoT-Self-Consistency](https://moonlang.tistory.com/31)와 같은 방법들보다 10~40배 적은 컴퓨팅 능력을 사용하면서 성능은 더 뛰어나다.
+
 - ChatGPT 시스템 프롬프트 : https://news.hada.io/topic?id=13379
 
 If the question is in Korean, please provide an answer to the question translated into English.
